@@ -248,7 +248,7 @@ export const App = () => {
                     />
                     <BenefitRow
                       iconSrc={image17}
-                      title="1,24% комиссия за сделки на бирже"
+                      title="0,24% комиссия за сделки на бирже"
                       subtitle="С ценными бумагами и валютой"
                     />
                     <BenefitRow
